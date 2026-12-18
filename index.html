@@ -7,22 +7,22 @@
 <link rel="canonical" href="https://caturamsal.netlify.app/" />
 <meta name="robots" content="index, follow" />
 
-<title>Catur Amsal – Main Catur Online &amp; Offline Gratis Tanpa Instal</title>
-<meta name="description" content="Main catur melawan komputer atau teman, online maupun offline, gratis tanpa download. Latih strategi lewat analisis permainan dan 500 teka-teki catur di Catur Amsal.">
+<title>Amsal – Main Catur Online Gratis, Latihan &amp; Strategi</title>
+<meta name="description" content="Amsal adalah permainan catur online gratis. Main melawan komputer atau teman, pelajari strategi, analisis langkah, dan latih kemampuan melalui 500 teka-teki catur.">
 <meta name="theme-color" content="#0b1118">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="id_ID">
-<meta property="og:site_name" content="Catur Amsal">
+<meta property="og:site_name" content="Amsal">
 <meta property="og:url" content="https://caturamsal.netlify.app/">
-<meta property="og:title" content="Catur Amsal – Main Catur Online &amp; Offline Gratis Tanpa Instal">
-<meta property="og:description" content="Main catur melawan komputer atau teman, online maupun offline, gratis tanpa download. Latih strategi lewat analisis permainan dan 500 teka-teki catur di Catur Amsal.">
+<meta property="og:title" content="Amsal – Main Catur Online Gratis, Latihan &amp; Strategi">
+<meta property="og:description" content="Amsal adalah permainan catur online gratis. Main melawan komputer atau teman, pelajari strategi, analisis langkah, dan latih kemampuan melalui 500 teka-teki catur.">
 
 <!-- Twitter Card; summary dipakai karena file belum menyediakan URL gambar preview -->
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Catur Amsal – Main Catur Online &amp; Offline Gratis Tanpa Instal">
-<meta name="twitter:description" content="Main catur melawan komputer atau teman, online maupun offline, gratis tanpa download. Latih strategi lewat analisis permainan dan 500 teka-teki catur di Catur Amsal.">
+<meta name="twitter:title" content="Amsal – Main Catur Online Gratis, Latihan &amp; Strategi">
+<meta name="twitter:description" content="Amsal adalah permainan catur online gratis. Main melawan komputer atau teman, pelajari strategi, analisis langkah, dan latih kemampuan melalui 500 teka-teki catur.">
 <style>
 :root{color-scheme:dark;--bg:#0b1118;--panel:#121c27;--panel2:#172432;--line:#263746;--text:#e8eef3;--muted:#91a2b1;--gold:#d6ad62;--gold2:#f0cf8a;--light:#eadcc2;--dark:#866345;--sel:#d6ad62;--hint:rgba(214,173,98,.62);--last:rgba(214,173,98,.35);--chk:#d94e58;--card:#121c27;--edge:#60452e}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#26394a 0,#111c28 42%,#0b1118 75%);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
@@ -85,12 +85,17 @@ main{max-width:1540px;margin:0 auto;padding:24px clamp(14px,3vw,42px) 32px}.topb
 .seo-faq-item+ .seo-faq-item{border-top:1px solid #2a3946;margin-top:14px;padding-top:14px}
 .seo-faq-item h3{font-size:.92rem;margin:0 0 6px}
 .seo-faq-item p{font-size:.86rem;line-height:1.6;color:#b9c6d0;margin:0}
+
+.seo-faq>p{font-size:.9rem;line-height:1.75;color:#c5d0d9;margin:0 0 14px}
+.seo-faq h3{font-size:.96rem;color:#e8eef3;margin:18px 0 7px}
+.seo-faq h3+p{font-size:.88rem;line-height:1.75;color:#b9c6d0;margin:0}
+
 </style>
 </head>
 <body>
 <main class="app-shell">
   <header class="topbar">
-    <div class="brand"><div class="brand-mark">♟</div><div><h1>Catur Amsal</h1><p>Play • Learn • Master</p></div></div>
+    <div class="brand"><div class="brand-mark">♟</div><div><h1>Amsal – Permainan Catur Online Gratis</h1><p>Play • Learn • Master</p></div></div>
     <div style="display:flex;align-items:center;gap:10px"><div class="top-pill">♜ &nbsp; Ruang bermain catur</div><button class="settings-trigger" id="openSettings" type="button" aria-haspopup="dialog" aria-controls="settingsModal">⚙ Pengaturan</button></div>
   </header>
   <div id="settingsModal" aria-hidden="true"><div id="settingsDialog" role="dialog" aria-modal="true" aria-labelledby="settingsTitle"><div id="settingsDialogHead"><div><h2 id="settingsTitle">⚙ Pengaturan permainan</h2><div class="settings-hint">Atur tampilan bidak, motif papan, dan jam catur.</div></div><button id="settingsClose" type="button" aria-label="Tutup pengaturan">✕</button></div><div id="settingsContent"></div></div></div>
@@ -133,7 +138,7 @@ main{max-width:1540px;margin:0 auto;padding:24px clamp(14px,3vw,42px) 32px}.topb
         </div>
         <div class="player-strip bottom"><div class="player-avatar">♔</div><div class="player-meta"><strong>Putih</strong><small>White pieces</small></div></div>
       </div>
-      <p class="note">Catur Amsal · Main dengan teman, tantang komputer, atau latih strategi melalui analisis dan teka-teki permainan.</p>
+      <p class="note">Amsal · Main catur dengan teman, tantang komputer, atau latih strategi melalui analisis dan teka-teki.</p>
     </section>
     <aside class="side">
       <div class="panel-section"><div class="panel-title">Status pertandingan</div><div id="status"></div>
@@ -174,15 +179,38 @@ main{max-width:1540px;margin:0 auto;padding:24px clamp(14px,3vw,42px) 32px}.topb
 </main>
 
 <section class="seo-faq" aria-labelledby="seo-faq-title">
-  <h2 id="seo-faq-title">Pertanyaan Umum tentang Catur Amsal</h2>
+  <h2 id="seo-faq-title">Tentang Amsal dan Permainan Catur</h2>
   <div class="seo-faq-item">
-    <h3>Apakah Catur Amsal bisa dimainkan gratis tanpa instal?</h3>
-    <p>Ya, Catur Amsal dapat dimainkan langsung di browser secara gratis tanpa perlu mengunduh atau menginstal aplikasi.</p>
+    <h3>Apa itu Amsal?</h3>
+    <p>Amsal adalah permainan catur berbasis browser yang membantu pengguna bermain dan berlatih catur. Anda dapat membuka permainan langsung dari browser tanpa memasang aplikasi.</p>
   </div>
   <div class="seo-faq-item">
-    <h3>Mode permainan apa saja yang tersedia?</h3>
-    <p>Tersedia mode 2 pemain lokal, melawan komputer dengan beberapa tingkat kesulitan, mode online dengan teman, analisis posisi, serta 500 teka-teki catur.</p>
+    <h3>Apakah Amsal bisa dimainkan gratis?</h3>
+    <p>Ya. Amsal dapat dimainkan secara gratis melalui browser. Pilih mode permainan yang tersedia dan mulai bermain.</p>
   </div>
+  <div class="seo-faq-item">
+    <h3>Bisakah bermain catur melawan komputer?</h3>
+    <p>Ya. Amsal menyediakan mode melawan komputer dengan pilihan tingkat kesulitan, sehingga pemula maupun pemain yang ingin berlatih dapat mencoba permainan sesuai kemampuan.</p>
+  </div>
+  <div class="seo-faq-item">
+    <h3>Apakah Amsal menyediakan permainan bersama teman?</h3>
+    <p>Amsal menyediakan pilihan bermain bersama teman serta mode dua pemain lokal. Gunakan pengaturan permainan yang tersedia untuk memilih mode yang sesuai.</p>
+  </div>
+  <div class="seo-faq-item">
+    <h3>Bagaimana cara belajar strategi catur di Amsal?</h3>
+    <p>Anda dapat meninjau riwayat langkah, menggunakan fitur analisis posisi, dan mengerjakan 500 teka-teki catur untuk melatih pengenalan pola serta pengambilan keputusan.</p>
+  </div>
+</section>
+
+<section class="seo-faq" aria-labelledby="about-amsal-title">
+  <h2 id="about-amsal-title">Amsal Catur: Main Catur Online dan Belajar Strategi</h2>
+  <p>Amsal adalah tempat bermain catur langsung melalui browser. Halaman permainan dirancang agar Anda dapat memulai permainan, berlatih melawan komputer, atau bermain bersama teman tanpa perlu mengunduh program desktop. Amsal juga dapat digunakan sebagai sarana latihan untuk memahami posisi bidak, merencanakan langkah, dan mengevaluasi jalannya permainan.</p>
+  <h3>Latihan catur untuk pemula dan pemain berpengalaman</h3>
+  <p>Jika baru belajar, mulailah dengan mengenali gerakan pion, benteng, kuda, gajah, menteri, dan raja. Setelah memahami aturan dasar, berlatihlah mengembangkan bidak, menguasai bagian tengah papan, menjaga keamanan raja, dan memperhatikan ancaman lawan. Pemain yang sudah terbiasa dapat menggunakan riwayat langkah dan analisis posisi untuk meninjau keputusan selama permainan.</p>
+  <h3>Asah kemampuan melalui teka-teki catur</h3>
+  <p>Teka-teki catur membantu melatih kemampuan melihat pola taktik seperti skak, skakmat, serangan ganda, dan langkah yang menghasilkan keuntungan posisi. Selesaikan latihan secara rutin, lalu periksa kembali variasi langkah sebelum memilih jawaban. Latihan singkat dan konsisten lebih bermanfaat daripada sekadar menghafal urutan langkah.</p>
+  <h3>Mulai bermain di Amsal</h3>
+  <p>Pilih mode permainan yang tersedia, atur preferensi melalui panel pengaturan, kemudian mulai pertandingan. Gunakan fitur analisis setelah permainan untuk mempelajari posisi penting. Amsal menggabungkan permainan dan latihan dalam satu halaman yang dapat diakses dari komputer maupun perangkat seluler.</p>
 </section>
 
 <script>
@@ -1079,20 +1107,31 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&settingsModal.class
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://caturamsal.netlify.app/#website",
+      "url": "https://caturamsal.netlify.app/",
+      "name": "Amsal",
+      "alternateName": [
+        "Amsal Catur",
+        "Catur Amsal"
+      ]
+    },
+    {
       "@type": "Organization",
       "@id": "https://caturamsal.netlify.app/#organization",
-      "name": "Catur Amsal",
-      "url": "https://caturamsal.netlify.app/"
+      "name": "Amsal",
+      "url": "https://caturamsal.netlify.app/",
+      "description": "Amsal adalah permainan catur berbasis browser untuk bermain dan berlatih catur."
     },
     {
       "@type": "WebApplication",
       "@id": "https://caturamsal.netlify.app/#webapp",
-      "name": "Catur Amsal",
+      "name": "Amsal",
       "url": "https://caturamsal.netlify.app/",
-      "description": "Main catur melawan komputer atau teman, online maupun offline, gratis tanpa download. Latih strategi lewat analisis permainan dan 500 teka-teki catur di Catur Amsal.",
+      "description": "Amsal adalah permainan catur online gratis. Main melawan komputer atau teman, pelajari strategi, analisis langkah, dan latih kemampuan melalui 500 teka-teki catur.",
       "applicationCategory": "GameApplication",
       "operatingSystem": "Any",
-      "inLanguage": "id",
+      "inLanguage": "id-ID",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -1100,6 +1139,9 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&settingsModal.class
       },
       "publisher": {
         "@id": "https://caturamsal.netlify.app/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://caturamsal.netlify.app/#website"
       }
     },
     {
@@ -1108,18 +1150,42 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&settingsModal.class
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Apakah Catur Amsal bisa dimainkan gratis tanpa instal?",
+          "name": "Apa itu Amsal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ya, Catur Amsal dapat dimainkan langsung di browser secara gratis tanpa perlu mengunduh atau menginstal aplikasi."
+            "text": "Amsal adalah permainan catur berbasis browser yang membantu pengguna bermain dan berlatih catur. Anda dapat membuka permainan langsung dari browser tanpa memasang aplikasi."
           }
         },
         {
           "@type": "Question",
-          "name": "Mode permainan apa saja yang tersedia?",
+          "name": "Apakah Amsal bisa dimainkan gratis?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tersedia mode 2 pemain lokal, melawan komputer dengan beberapa tingkat kesulitan, mode online dengan teman, analisis posisi, serta 500 teka-teki catur."
+            "text": "Ya. Amsal dapat dimainkan secara gratis melalui browser. Pilih mode permainan yang tersedia dan mulai bermain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bisakah bermain catur melawan komputer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Amsal menyediakan mode melawan komputer dengan pilihan tingkat kesulitan, sehingga pemula maupun pemain yang ingin berlatih dapat mencoba permainan sesuai kemampuan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah Amsal menyediakan permainan bersama teman?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Amsal menyediakan pilihan bermain bersama teman serta mode dua pemain lokal. Gunakan pengaturan permainan yang tersedia untuk memilih mode yang sesuai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara belajar strategi catur di Amsal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Anda dapat meninjau riwayat langkah, menggunakan fitur analisis posisi, dan mengerjakan 500 teka-teki catur untuk melatih pengenalan pola serta pengambilan keputusan."
           }
         }
       ]
